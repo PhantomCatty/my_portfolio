@@ -5,7 +5,8 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  // The LUMINA archive is a preserved standalone project with its own scripts.
+  globalIgnores(['dist', 'public/lumina']),
   {
     files: ['**/*.{js,jsx}'],
     extends: [

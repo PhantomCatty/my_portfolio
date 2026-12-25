@@ -25,7 +25,7 @@ export const USER_PROFILE = {
   name: 'Zhenming Duan',
   roleTitle: 'Technical Game Developer & Creative Technologist',
   avatar: profilePic,
-  bio: 'An explorer of interactive frontiers, a technical generalist, and a bridge between disciplines — uniting gameplay engineering, systems architecture, technical art, and experience-driven design.',
+  bio: 'An explorer of interactive frontiers, a technical generalist, and a bridge between disciplines.',
   quickFacts: [
     { label: 'EDUCATION', value: 'B.Eng. Software Engineering, Southeast University' },
     { label: 'INDUSTRY', value: 'Commercial Game System Designer & Client Engineer' },
@@ -49,7 +49,7 @@ export const LUMINA_PROJECT = {
   role: 'Solo Developer (Architecture, Character AI, Technical Art, Narrative)',
   platform: 'Windows · Unity 6 / C# / URP · In Development',
   recognition: 'Steam Coming Soon (App ID 5066850)',
-  desc: 'A shared everyday life with a virtual character — combining first-person 3D exploration, VTuber career simulation, and Windows desktop focus sessions.',
+  desc: 'A narrative companion game combining first-person 3D exploration, virtual idol simulation, and Windows desktop focus sessions.',
   highlights: [
     'Decoupled CharacterAIService & CharacterPerformanceService via shared CharacterBrainModel',
     'Win32 window management for Windows desktop embedding, input handling, and host recovery',
@@ -64,7 +64,7 @@ export const LUMINA_PROJECT = {
   ],
   detailedDesc: `In **LUMINA: Echoes of Astalia**, the player is a prototype AI sharing a home with a struggling indie VTuber. Everyday routines, a streaming career, and a growing relationship unfold alongside the mystery of the player's origins.
 
-As sole developer, I take responsibility for gameplay architecture, character AI, character performance, 3D production, environment lighting, and narrative tooling while leveraging AI-assisted development workflows.
+As sole developer, I own all core gameplay systems, character AI, character performance, 3D production, environment lighting, and narrative tools (using AI-assisted workflows to accelerate solo production).
 
 ### Intent and Expression Architecture
 \`CharacterAIService\` handles behavior selection, navigation, and state. \`CharacterPerformanceService\` handles animation, gaze, IK, expressions, and lip sync. A shared \`CharacterBrainModel\` connects the two, allowing decision and expression to run at different update intervals and stay responsive in companion mode.
@@ -73,7 +73,7 @@ As sole developer, I take responsibility for gameplay architecture, character AI
 Implemented native Windows desktop embedding through Win32 window management, handling transparent desktop attachment, input routing, and recovery logic when the Windows desktop host resets or changes display configuration.
 
 ### Data-Driven Narrative & Focus Loop
-Built a focus-session loop linking character companionship, completion dialogues, player self-evaluation, and in-game rewards. Dialogue, quest, and cutscene systems are driven by custom CSV/XLSX export tools that generate C# configuration classes and JSON data—maintaining **522 dialogue records across 27 dialogue-tree definitions**.
+Built a focus-session loop linking character companionship, completion dialogues, player self-evaluation, and in-game rewards. Dialogue, quest, and cutscene systems are driven by custom CSV/XLSX export tools that generate C# configuration classes and JSON data, maintaining **522 dialogue records across 27 dialogue-tree definitions**.
 
 ### Visual Pipeline & Collaborators
 I built Astalia's 3D game model, motion creation pipeline, scene layout, URP day–night lighting, baked lightmaps, and fallback validation logic. Original character illustration by **DaiDie**; supporting characters use VRoid or similar editors alongside disclosed purchased assets and functional plugins.`,
@@ -103,7 +103,7 @@ export const PROJECTS = [
     role: 'Game System Designer & Primary Numerical Designer',
     platform: 'Mobile (iOS / Android) · Live Service',
     recognition: '2.5M+ RMB Spring Festival Event Revenue',
-    desc: 'Primary numerical designer and system designer for a live 3D anime-style hero collector RPG—leading economy modeling, cross-server monetization refactoring, and major seasonal events.',
+    desc: 'Primary numerical designer and system designer for a live 3D anime-style hero collector RPG, responsible for economy modeling, cross-server monetization refactoring, and major seasonal events.',
     highlights: [
       'Led closed-loop resource economy & user-profile modeling for the Spring Festival event (2.5M+ RMB revenue)',
       'Rebuilt core numerical & cross-server monetization systems validated with Excel simulations and in-house Unity tools',
@@ -115,7 +115,7 @@ export const PROJECTS = [
 ### Key Contributions & Design Decisions
 * **Numerical System Refactoring**: Rebuilt mathematical foundations for core systems, including complex cross-server monetization modules. Validated balance and progression curves using Excel simulations and custom in-house Unity testing tools.
 * **Major Event Economy Design**: Led the comprehensive numerical design for the Spring Festival update. Accounted for progression discrepancies across servers by grouping reward structures by server start time, building a closed-loop economy across RMB, primary currency, and in-game resources. The event contributed **over 2.5 million RMB** in revenue.
-* **Cross-Functional Production**: Acted as a coordination hub across art, engineering, and QA using Feishu/Lark—delivering critical event modules on a compressed 5-day timeline (vs. 10-day original schedule) with 100% on-time delivery.`,
+* **Cross-Functional Production**: Acted as a coordination hub across art, engineering, and QA using Feishu/Lark, delivering critical event modules in 5 days against a 10-day schedule with 100% on-time delivery.`,
     contentCards: [
       { type: 'link', content: 'https://play.google.com/store/apps/details?id=com.mover.twmysq&pli=1', description: 'View on Google Play' },
       { type: 'image', content: img2_1 },
@@ -230,15 +230,15 @@ export const PROJECTS = [
       'Includes Finite State Machine Boss AI, Prefab level streaming, and PolygonCropper.cs source excerpt',
     ],
     tag: ['Constraint-Based Design', 'Finite State Machine', 'Geometry Algorithm'],
-    detailedDesc: `**Sweet Exodus** is a comprehensive solo remake of **Sweet Adventure**—a 3-day Game Jam prototype I led (team of 6) that earned the **Best Level Design Nomination** at the Tencent University Game Development Challenge (Nanjing Division).
+    detailedDesc: `**Sweet Exodus** is a comprehensive solo remake of **Sweet Adventure**, a 3-day Game Jam prototype I led (team of 6) that earned the **Best Level Design Nomination** at the Tencent University Game Development Challenge (Nanjing Division).
 
 ### Design: The Cyclic Action Mechanic
-* **Input Constraints as Strategy**: Jump, Dash, and Float are mutually exclusive states bound to a single execution key and cycled in sequence—shifting platforming from pure reflex to rhythmic planning.
+* **Input Constraints as Strategy**: Jump, Dash, and Float are mutually exclusive states bound to a single execution key and cycled in sequence, shifting platforming from reflex to rhythmic planning.
 * **Onboarding & Level Flow**: Addressed unclear objectives in playtesting by building Timeline & Cinemachine opening guidance sequences alongside mechanic-driven puzzle stages.
 
 ### Technical: Architecture, AI & Geometry
-* **Modular Level Management**: Implemented a Prefab-based level streaming system for seamless scene transitions.
-* **FSM Boss AI**: Built multi-phase Boss AI via Finite State Machines for readable yet challenging encounter transitions.
+* **Modular Level Management**: Implemented a Prefab-based level streaming system for clean scene transitions.
+* **FSM Boss AI**: Built multi-phase Boss AI via Finite State Machines for predictable yet challenging attack patterns.
 * **Geometry Clipping**: Implemented \`PolygonCropper.cs\` (inspectable below) for procedural polygon cropping.`,
     contentCards: [
       { type: 'link', content: 'https://nekokop.itch.io/sweet-exodus', description: 'Play on itch.io' },
@@ -258,10 +258,10 @@ export const PROJECTS = [
     teamContext: 'Solo Producer & Performer (with Commissioned Art)',
     role: 'Producer, Technical Artist, Narrative Designer, Virtual Performer',
     platform: 'Bilibili Live · Live2D · Unity / Blender · RVC',
-    desc: 'A cross-media experiment born from a 2024 player-community crisis—combining real-time voice conversion (RVC), Live2D performance, and 3D assets to explore virtual companionship.',
+    desc: 'A cross-media experiment born from a 2024 player-community crisis, combining real-time voice conversion (RVC), Live2D performance, and 3D assets.',
     highlights: [
       'Integrates Real-Time Voice Conversion (RVC), Live2D performance, and custom 3D Unity/Blender assets',
-      'Ethnographic & narrative inquiry into emotional resonance between players and virtual characters',
+      'Cross-media exploration of digital identity and player-character emotional connection',
       'Direct conceptual predecessor to LUMINA: Echoes of Astalia',
     ],
     tag: ['Interactive Media', 'Live2D & RVC', '3D Character Production', 'Narrative Research'],
@@ -285,7 +285,7 @@ export const EXPERIENCE_ITEMS = [
     role: 'Solo Game Developer & Designer',
     location: 'LUMINA: Echoes of Astalia',
     bullets: [
-      'Architecting a Unity 6 narrative companion game uniting 3D exploration, VTuber simulation, and Win32 Windows desktop focus sessions.',
+      'Designing and developing a Unity 6 companion game combining 3D exploration, virtual idol simulation, and Windows (Win32) desktop focus sessions.',
       'Built decoupled Character AI & Performance services, CSV/XLSX→C#/JSON narrative pipeline (522 dialogue records / 27 trees), and URP day–night lighting with fallback validation.',
     ],
   },
@@ -331,25 +331,25 @@ export const DISCIPLINES = [
   {
     id: 'code',
     label: 'Gameplay & Systems Engineering',
-    title: 'Make the architecture hold.',
-    note: 'Decoupled systems, engine pipelines, and runtime reliability in service of player experience.',
+    title: 'Gameplay systems, architecture, and runtime stability',
+    note: 'Decoupled systems, engine pipelines, and runtime reliability supporting responsive gameplay.',
   },
   {
     id: 'art',
     label: 'Technical Art & Graphics',
-    title: 'Make the world tangible.',
+    title: 'Real-time rendering, shaders, lighting, and 3D assets',
     note: 'From HLSL volumetric scattering and URP lighting to Blender rigging and motion pipelines.',
   },
   {
     id: 'design',
     label: 'Game & Economy Design',
-    title: 'Make every constraint meaningful.',
+    title: 'Economy modeling, game balance, and mechanics',
     note: 'Closed-loop commercial economies, cyclic gameplay mechanics, and quantitative tuning.',
   },
   {
     id: 'tool',
     label: 'Workflows & Collaboration',
-    title: 'Bridge engineering, art, and teams.',
+    title: 'Data pipelines, AIGC workflows, and team coordination',
     note: 'Data-driven export tooling, AIGC production pipelines, and clear cross-team documentation.',
   },
 ];
@@ -362,7 +362,7 @@ export const SKILL_NODES = [
   { id: 'a2', label: 'Shaders & Rendering Pipelines', category: 'art', level: 'TECH ART', desc: 'Authoring HLSL, ShaderLab, and Shader Graph effects; configuring URP day–night lighting, baked lightmaps, material switching, and stylized character rendering.' },
   { id: 'a3', label: 'Tools & Pipeline Automation', category: 'art', level: 'TECH ART', desc: 'Building CSV/XLSX → C#/JSON data generators, shader migration scripts, runtime animation previews, and developer consoles for rapid iteration.' },
   { id: 'a4', label: '3D Character & Motion Production', category: 'art', level: 'TECH ART', desc: 'Modeling and rigging stylized 3D characters in Blender (including Astalia and Monster Hunter Wilds character mods) with clean topology and motion pipelines for engine integration.' },
-  { id: 'd2', label: 'System & Economy Design', category: 'design', level: 'DESIGN', desc: 'Architecting live F2P gameplay loops and closed-loop resource economies; validating balance via Excel simulations, KPI analysis (ROAS/ARPU/ARPPU/DAU), and Unity testing tools.' },
+  { id: 'd2', label: 'System & Economy Design', category: 'design', level: 'DESIGN', desc: 'Designing live F2P gameplay loops and closed-loop resource economies; validating balance via Excel simulations, KPI analysis (ROAS/ARPU/ARPPU/DAU), and Unity testing tools.' },
   { id: 'd3', label: 'Software Architecture Patterns', category: 'design', level: 'DESIGN', desc: 'Applying PureMVC, EventBus, ServiceLocator, Observer, and State patterns to maintain decoupled, testable codebases across solo and team projects.' },
   { id: 'd4', label: 'Procedural Content Generation', category: 'design', level: 'DESIGN', desc: 'Developing automated level generation tools, including Wave Function Collapse (WFC) for coherent spatial structures and geometric polygon cropping.' },
   { id: 't2', label: 'AIGC & Creative Pipelines', category: 'tool', level: 'WORKFLOW', desc: 'Integrating Stable Diffusion, ComfyUI, LoRA style training, RVC voice conversion, and Suno AI into rapid prototyping and independent production workflows.' },

@@ -436,10 +436,10 @@ export default function Studio({ projects, disciplines, ProjectDialog }) {
           <div className="section-header">
             <div>
               <span className="section-index">03 / CAPABILITIES</span>
-              <h2 id="cap-title">Engineering in Service of Experience</h2>
+              <h2 id="cap-title">Skills &amp; Technical Disciplines</h2>
             </div>
             <p className="section-subcopy">
-              I work across gameplay architecture, real-time graphics, economy design, and production tooling—connecting how a system is built to how it feels to inhabit.
+              I work across gameplay engineering, real-time graphics, system and economy design, and development tools.
             </p>
           </div>
 

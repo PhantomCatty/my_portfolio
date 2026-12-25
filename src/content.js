@@ -122,66 +122,6 @@ export const PROJECTS = [
     ],
   },
   {
-    id: 'proj_atmos',
-    name: 'ATMOSPHERIC SCATTERING',
-    subtitle: 'Real-Time Volumetric Cloud Rendering',
-    type: 'Computer Graphics Research',
-    categories: ['systems', 'interactive'],
-    teamContext: 'Academic Research · Southeast University',
-    role: 'Graphics Researcher & Shader Programmer',
-    platform: 'Unity SRP · HLSL / ShaderLab',
-    recognition: 'Supervised Undergraduate Graphics Research (SRTP)',
-    desc: 'Real-time physically-based volumetric cloud rendering in Unity SRP using Mie scattering, ray marching, and 3D texture sampling for multiple-scattering approximation.',
-    highlights: [
-      'Implemented physically-based Cloud Marching shaders in Unity ShaderLab and HLSL on SRP',
-      'Investigated external (multiple) scattering in cloud media via per-step 3D texture storage',
-      'Applied weighted probability density random sampling to improve scattering accuracy in real time',
-    ],
-    tag: ['Real-Time Rendering', 'HLSL / ShaderLab', 'Ray Marching', 'Mie Scattering'],
-    detailedDesc: `Supervised by Lecturer Hui Tang at **Southeast University** (11/2022–10/2023), this research project explored physically-based real-time volumetric cloud rendering within Unity's Scriptable Render Pipeline (SRP).
-
-### Technical Approach & Decisions
-* **Volumetric Ray Marching & Mie Scattering**: Proposed and implemented a real-time volumetric cloud rendering pipeline combining ray marching with Mie phase functions in Unity ShaderLab and HLSL.
-* **Multiple-Scattering Approximation**: Addressed the computational cost of external (multiple) scattering among cloud medium particles by storing per-step sampling data in **3D textures**.
-* **Weighted Sampling**: Applied random sampling with weighted probability density calculations to improve visual accuracy and stability while maintaining real-time frame budgets.`,
-    contentCards: [],
-    visualSpec: {
-      codeLabel: 'HLSL / SRP',
-      title: 'Ray Marching & Mie Scattering Pipeline',
-      metrics: ['Unity SRP', '3D Texture LUT', 'Weighted PDF Sampling'],
-    },
-  },
-  {
-    id: 'proj_zunwu',
-    name: 'ZUN WU ER SHANG',
-    subtitle: 'Roguelike Reverse Tower Defense',
-    type: 'Shipped Indie Game (Steam)',
-    categories: ['systems', 'commercial'],
-    teamContext: 'Indie Team · Released on Steam',
-    role: 'Game Developer (Localization, Framework & Release)',
-    platform: 'PC (Windows · Steam) · Unity / C#',
-    recognition: 'Best Business Value Award — 3rd CUSGA',
-    desc: 'Late-stage engineering, real-time localization architecture, framework migration, and Steam release preparation for an award-winning Roguelike reverse tower defense title.',
-    highlights: [
-      'Won the Best Business Value Award at the 3rd CUSGA (China University Students Game Awards)',
-      'Implemented real-time language switching architecture using Unity ScriptableObject',
-      'Handled Steam store listing integration, bug fixing, framework migration, and Tencent Cloud Game SDK integration',
-    ],
-    tag: ['Shipped on Steam', 'Unity ScriptableObject', 'Localization', 'Team Delivery'],
-    detailedDesc: `**Zun Wu Er Shang** is a Roguelike Reverse Tower Defense game released on Steam (08/2023–05/2024). Joining the team during late-stage production, I focused on engineering polish, release readiness, and cross-platform services.
-
-### Key Technical Contributions
-* **Real-Time Localization System**: Designed and implemented instant runtime language switching built on **Unity ScriptableObject** data assets, decoupling text/UI tables from scene logic.
-* **Release & Platform Integration**: Executed framework migration, late-stage bug fixing, Steam store listing setup, and **Tencent Cloud Game** service integration.
-* **Recognition**: Awarded **Best Business Value Award** at the 3rd China University Students Game Awards (CUSGA).`,
-    contentCards: [],
-    visualSpec: {
-      codeLabel: 'SHIPPED · STEAM',
-      title: '3rd CUSGA — Best Business Value Award',
-      metrics: ['Unity C#', 'ScriptableObject i18n', 'Tencent Cloud Game'],
-    },
-  },
-  {
     id: 'proj_03',
     name: "NEKOS' WAR",
     type: '2D Real-Time Tactical Tower Defense',
@@ -338,7 +278,7 @@ export const DISCIPLINES = [
     id: 'art',
     label: 'Technical Art & Graphics',
     title: 'Real-time rendering, shaders, lighting, and 3D assets',
-    note: 'From HLSL volumetric scattering and URP lighting to Blender rigging and motion pipelines.',
+    note: 'From URP lighting and shaders to Blender rigging and motion pipelines.',
   },
   {
     id: 'design',
@@ -358,7 +298,7 @@ export const SKILL_NODES = [
   { id: 'c2', label: 'Languages & System Programming', category: 'code', level: 'ENGINEERING', desc: 'Proficient in C# for Unity development. Experienced in C++ system programming (including a compiler and raw Win32 API desktop integration), Java, and TypeScript.' },
   { id: 'c3', label: 'Game Engines', category: 'code', level: 'ENGINEERING', desc: 'Extensive production experience in Unity 6 (URP, SRP, Scripting API, Physics, UI, ScriptableObject), Cocos Creator, Egret (PureMVC), and foundational Unreal Engine 5.' },
   { id: 'c4', label: 'Gameplay & AI Architecture', category: 'code', level: 'ENGINEERING', desc: 'Decoupled Character AI / Performance services, utility-based behavior dispatchers, multi-stage modular damage pipelines, 3D/2D controllers, and multi-phase FSM Boss AI.' },
-  { id: 'c5', label: 'Computer Graphics & Math', category: 'code', level: 'ENGINEERING', desc: 'Solid academic foundation in Computer Graphics: implemented a Path Tracer from scratch and researched real-time volumetric cloud rendering (Mie scattering, ray marching, 3D textures).' },
+  { id: 'c5', label: 'Computer Graphics & Math', category: 'code', level: 'ENGINEERING', desc: 'Solid academic foundation in Computer Graphics. Implemented a Path Tracer from scratch, applying Linear Algebra and 3D transformation logic.' },
   { id: 'a2', label: 'Shaders & Rendering Pipelines', category: 'art', level: 'TECH ART', desc: 'Authoring HLSL, ShaderLab, and Shader Graph effects; configuring URP day–night lighting, baked lightmaps, material switching, and stylized character rendering.' },
   { id: 'a3', label: 'Tools & Pipeline Automation', category: 'art', level: 'TECH ART', desc: 'Building CSV/XLSX → C#/JSON data generators, shader migration scripts, runtime animation previews, and developer consoles for rapid iteration.' },
   { id: 'a4', label: '3D Character & Motion Production', category: 'art', level: 'TECH ART', desc: 'Modeling and rigging stylized 3D characters in Blender (including Astalia and Monster Hunter Wilds character mods) with clean topology and motion pipelines for engine integration.' },

@@ -4,7 +4,8 @@ import ReactMarkdown from 'react-markdown';
 import { ArrowUpRight, ArrowLeft, X, Code2 } from 'lucide-react';
 import { PROJECTS, DISCIPLINES, LUMINA_CLIPS } from './content';
 
-const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\.?\//, '')}`;
+const asset = (path) =>
+  /^https?:\/\//.test(path) ? path : `${import.meta.env.BASE_URL}${path.replace(/^\.?\//, '')}`;
 const media = (name) => asset(`media/${name}`);
 
 function ExternalLink({ href, children, className = '' }) {

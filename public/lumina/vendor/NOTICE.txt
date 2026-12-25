@@ -1,9 +1,0 @@
-model-viewer 4.1.0 — Google LLC / The model-viewer Authors. Apache License 2.0.
-Source: https://github.com/google/model-viewer
-Distribution: https://unpkg.com/@google/model-viewer@4.1.0/dist/model-viewer.min.js
-
-Draco 1.5.7 — The Draco Authors. Apache License 2.0.
-Source: https://github.com/google/draco
-Distribution: https://www.gstatic.com/draco/versioned/decoders/1.5.7/
-
-Project images, videos, character geometry, and textures are supplied by the portfolio owner and retain their original rights and credits.

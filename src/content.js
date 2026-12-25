@@ -16,7 +16,7 @@ export const SITE_LINKS = {
   resume: 'Zhenming_Duan_CV.pdf',
   steam: 'https://store.steampowered.com/app/5066850/LUMINA/',
   itch: 'https://nekokop.itch.io/',
-  luminaArchive: 'lumina/index.html',
+  luminaArchive: 'https://phantomcatty.github.io/LUMINA_Website/',
   githubUrl: '',
 };
 
@@ -110,7 +110,7 @@ export const PROJECTS = [
       'Coordinated cross-functional teams via Feishu to deliver critical event modules in 5 days against a 10-day schedule',
     ],
     tag: ['Game Economy & Balance', 'Live Operations', 'Quantitative Analytics', 'Cross-Team Production'],
-    detailedDesc: `**Contract of Fate** is a live 3D Idle Card RPG featuring anime-style aesthetics and strategy elements. As a System and Numerical Designer, I focused on optimizing the game's economy, analyzing live metrics (ROA, ARPU, ARPPU, DAU), and leading high-revenue seasonal events.
+    detailedDesc: `**Contract of Fate** is a live 3D Idle Card RPG featuring anime-style aesthetics and strategy elements. As a System and Numerical Designer, I focused on optimizing the game's economy, analyzing live metrics (ROAS, ARPU, ARPPU, DAU), and leading high-revenue seasonal events.
 
 ### Key Contributions & Design Decisions
 * **Numerical System Refactoring**: Rebuilt mathematical foundations for core systems, including complex cross-server monetization modules. Validated balance and progression curves using Excel simulations and custom in-house Unity testing tools.
@@ -295,7 +295,7 @@ export const EXPERIENCE_ITEMS = [
     role: 'Game System Designer',
     location: 'Contract of Fate (Live F2P RPG)',
     bullets: [
-      'Analyzed live KPIs (ROA, ARPU, ARPPU, DAU) and rebuilt core numerical & cross-server monetization systems validated via Excel and in-house Unity tools.',
+      'Analyzed live KPIs (ROAS, ARPU, ARPPU, DAU) and rebuilt core numerical & cross-server monetization systems validated via Excel and in-house Unity tools.',
       'Led closed-loop resource economy design for the Spring Festival event (2.5M+ RMB revenue) and coordinated cross-functional Feishu delivery in 5 days against a 10-day plan.',
     ],
   },
@@ -362,7 +362,7 @@ export const SKILL_NODES = [
   { id: 'a2', label: 'Shaders & Rendering Pipelines', category: 'art', level: 'TECH ART', desc: 'Authoring HLSL, ShaderLab, and Shader Graph effects; configuring URP day–night lighting, baked lightmaps, material switching, and stylized character rendering.' },
   { id: 'a3', label: 'Tools & Pipeline Automation', category: 'art', level: 'TECH ART', desc: 'Building CSV/XLSX → C#/JSON data generators, shader migration scripts, runtime animation previews, and developer consoles for rapid iteration.' },
   { id: 'a4', label: '3D Character & Motion Production', category: 'art', level: 'TECH ART', desc: 'Modeling and rigging stylized 3D characters in Blender (including Astalia and Monster Hunter Wilds character mods) with clean topology and motion pipelines for engine integration.' },
-  { id: 'd2', label: 'System & Economy Design', category: 'design', level: 'DESIGN', desc: 'Architecting live F2P gameplay loops and closed-loop resource economies; validating balance via Excel simulations, KPI analysis (ROA/ARPU/ARPPU/DAU), and Unity testing tools.' },
+  { id: 'd2', label: 'System & Economy Design', category: 'design', level: 'DESIGN', desc: 'Architecting live F2P gameplay loops and closed-loop resource economies; validating balance via Excel simulations, KPI analysis (ROAS/ARPU/ARPPU/DAU), and Unity testing tools.' },
   { id: 'd3', label: 'Software Architecture Patterns', category: 'design', level: 'DESIGN', desc: 'Applying PureMVC, EventBus, ServiceLocator, Observer, and State patterns to maintain decoupled, testable codebases across solo and team projects.' },
   { id: 'd4', label: 'Procedural Content Generation', category: 'design', level: 'DESIGN', desc: 'Developing automated level generation tools, including Wave Function Collapse (WFC) for coherent spatial structures and geometric polygon cropping.' },
   { id: 't2', label: 'AIGC & Creative Pipelines', category: 'tool', level: 'WORKFLOW', desc: 'Integrating Stable Diffusion, ComfyUI, LoRA style training, RVC voice conversion, and Suno AI into rapid prototyping and independent production workflows.' },

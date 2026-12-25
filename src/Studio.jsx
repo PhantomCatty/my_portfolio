@@ -22,7 +22,8 @@ import {
   EDUCATION_AND_HONORS,
 } from './content';
 
-const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\.?\//, '')}`;
+const asset = (path) =>
+  /^https?:\/\//.test(path) ? path : `${import.meta.env.BASE_URL}${path.replace(/^\.?\//, '')}`;
 const media = (name) => asset(`media/${name}`);
 
 const FILTERS = [
